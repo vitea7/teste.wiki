@@ -1,0 +1,10 @@
+  $allowed_ips = array(
+	  '79.140.172.250'
+  );
+
+  if (in_array($_SERVER['REMOTE_ADDR'], $allowed_ips))
+  {
+	  echo '<h1>';
+	  print_r($json->data[0]->link);
+	  echo '</h1>';
+  }
