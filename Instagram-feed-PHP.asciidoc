@@ -1,3 +1,7 @@
+pentru TOKENS
+http://instagram.pixelunion.net/
+
+
   <?php
 
     $token = 'XXXX';
